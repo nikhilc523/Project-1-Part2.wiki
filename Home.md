@@ -123,36 +123,37 @@ The Dockerfile is the blueprint for creating the Docker image. It specifies the 
 
 Below is the Dockerfile code, with explanations for each part:
 
-Dockerfile
+### Dockerfile
 
 `# Use a specific version of the official Nginx image`
+
 `FROM nginx:1.23`
 
 `# Copy the HTML files to the Nginx HTML directory`
-`COPY ./home.html /usr/share/nginx/html/home.html`
-`COPY ./about.html /usr/share/nginx/html/about.html`
-`COPY ./contact.html /usr/share/nginx/html/contact.html`
-`COPY ./sample.html /usr/share/nginx/html/sample.html`
 
-`# Copy CSS files to the Nginx HTML directory`
+`COPY ./home.html /usr/share/nginx/html/home.html`
+
+`COPY ./about.html /usr/share/nginx/html/about.html`
+
+`COPY ./contact.html /usr/share/nginx/html/contact.html`
+
+`COPY ./sample.html /usr/share/nginx/html/sample.html` # Copy CSS files to the Nginx HTML directory`
+
 `COPY ./style.css /usr/share/nginx/html/style.css`
+
 `COPY ./responsive-style.css /usr/share/nginx/html/responsive-style.css`
+
 `COPY ./contact.css /usr/share/nginx/html/contact.css`
 
-`# Copy JavaScript files to the Nginx HTML directory`
-`COPY ./js/main.js /usr/share/nginx/html/js/main.js`
+`# Copy JavaScript files to the Nginx HTML directory` `COPY ./js/main.js /usr/share/nginx/html/js/main.js`
 
-`# Copy images to the Nginx HTML directory`
-`COPY ./imgs /usr/share/nginx/html/imgs`
+`# Copy images to the Nginx HTML directory` `COPY ./imgs /usr/share/nginx/html/imgs`
 
-`# Copy screenshots to the Nginx HTML directory`
-`COPY ./Screenshot /usr/share/nginx/html/Screenshot`
+`# Copy screenshots to the Nginx HTML directory` `COPY ./Screenshot /usr/share/nginx/html/Screenshot`
 
-`# Copy the custom Nginx configuration file`
-`COPY ./default.conf /etc/nginx/conf.d/`
+`# Copy the custom Nginx configuration file` `COPY ./default.conf /etc/nginx/conf.d/`
 
-`# Expose port 80`
-`EXPOSE 80`
+`# Expose port 80` `EXPOSE 80`
 
 Explanation of Each Line:
 `FROM nginx:1.23:` This specifies the base image as Nginx version 1.23, a stable version for web server usage.
