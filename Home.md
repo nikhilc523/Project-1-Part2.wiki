@@ -225,14 +225,21 @@ You will be prompted to enter your Docker Hub username and password. After loggi
 
 **Step 2:** Tag the Docker Image
 
-Docker images need to be tagged with the repository name before they can be pushed to Docker Hub. The tag format is:`docker tag <image-id> <docker-username>/<repository-name>:<tag>`
+<img width="704" alt="Screenshot 2024-10-08 at 4 19 38 AM" src="https://github.com/user-attachments/assets/7f2d85b8-37ae-44da-9719-a0b396414a00">
+
+Docker images need to be tagged with the repository name before they can be pushed to Docker Hub. 
+
+The tag format is:`docker tag <image-id> <docker-username>/<repository-name>:<tag>`
+
 For example, if your image ID is abc123456789 and your Docker Hub username is your-username, you can tag it as follows:
 `docker tag abc123456789 your-username/bigbites:latest` This command associates the image with the repository your-username/bigbites and gives it the latest tag.
 
 **Step 3:** Push the Docker Image to Docker Hub
 
 Once the image is tagged, you can push it to Docker Hub using the docker push command. `docker push nikhilc18/bigbites:latest`
+
 Expected Output:
+
 You will see the progress of your image being uploaded to Docker Hub. It will look something like this:
 
 <img width="729" alt="Screenshot 2024-10-08 at 4 15 44 AM" src="https://github.com/user-attachments/assets/9382e809-b7ca-4f46-83f6-0dd2b926a071">
@@ -244,6 +251,10 @@ Navigate to Docker Hub and log in to your account.
 * Go to your Repositories section.
 * You should see your newly pushed image (big bites) listed under your repositories.
 * Clicking on the repository will show the image, its tags, and the command to pull it.
+
+<img width="1438" alt="Screenshot 2024-10-08 at 4 18 40 AM" src="https://github.com/user-attachments/assets/d96f56f8-af12-4659-a611-438fd022f433">
+
+
 
 ### Summary of Commands
 * Log in to Docker Hub: `docker login`
