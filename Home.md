@@ -303,8 +303,10 @@ To pull your Docker image from Docker Hub to the EC2 instance, follow these step
 Log into Your Docker Hub Account (Optional): If your image is private, you need to log in to Docker Hub. Command :`docker login`
 
 Enter your Docker Hub username and password when prompted.
+<img width="714" alt="Screenshot 2024-10-08 at 4 47 52 AM" src="https://github.com/user-attachments/assets/61499a4b-a29f-47b0-b011-41140742b024">
 
 **Pull the Docker Image:** Use the docker pull command to download your Docker image from Docker Hub. Replace your_username/your_image_name with the appropriate image name. Command: `docker pull your_username/your_image_name`
+<img width="744" alt="Screenshot 2024-10-08 at 4 50 07 AM" src="https://github.com/user-attachments/assets/10479ed5-2ef0-4db3-8b2c-1fb3758cf8e9">
 
 **Expected Output:** You should see progress messages indicating the layers being downloaded and a confirmation once the image is pulled successfully.
 
