@@ -65,15 +65,15 @@ You can add tags to your instance for better management, such as:
 Key: Name
 Value: BigBite
 
-**Step 9: **Configure Security Group
+**Step 9**: Configure Security Group
 
 In the Configure Security Group step, create a new security group or select an existing one.
 
 Add the following rules to allow necessary traffic:
 
-Type: Custom TCP | Protocol: TCP | Port Range: 8080 | Source: Anywhere (0.0.0.0/0)
+**Type**: Custom TCP | Protocol: TCP | Port Range: 8080 | Source: Anywhere (0.0.0.0/0)
 
-Type: SSH | Protocol: TCP | Port Range: 22 | Source: My IP (for security)
+**Type**: SSH | Protocol: TCP | Port Range: 22 | Source: My IP (for security)
 
 **Step 10:** Review and Launch
 
@@ -157,7 +157,9 @@ Below is the Dockerfile code, with explanations for each part:
 
 Explanation of Each Line:
 `FROM nginx:1.23:` This specifies the base image as Nginx version 1.23, a stable version for web server usage.
+
 `COPY ./home.html /usr/share/nginx/html/home.html: `Copies the home.html file from your local directory to the Nginx HTML directory within the container.
+
 `COPY ./about.html /usr/share/nginx/html/about.html:` Copies the about.html file to the container.
 
 `COPY ./contact.html /usr/share/nginx/html/contact.html:` Copies the contact.html file.
