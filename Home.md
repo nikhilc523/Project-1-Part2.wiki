@@ -33,10 +33,6 @@ Go to the [AWS Management Console](https://aws.amazon.com/console/).
 Log in with your AWS account credentials. If you don't have an account, you'll need to create one.
 
 **Step 2:** Access the EC2 Dashboard
-<img width="1196" alt="Screenshot 2024-10-08 at 3 11 07 AM" src="https://github.com/user-attachments/assets/48ad0d7b-71f0-4dab-b1ae-7481b7263d33">
-<img width="1428" alt="Screenshot 2024-10-08 at 3 10 45 AM" src="https://github.com/user-attachments/assets/216f92ee-89d2-4ee4-8836-024a38b6ba10">
-<img width="1440" alt="Screenshot 2024-10-08 at 3 09 48 AM" src="https://github.com/user-attachments/assets/4130d061-c11f-4ed9-bcb9-8288ca6d51c3">
-<img width="1440" alt="Screenshot 2024-10-08 at 3 09 25 AM" src="https://github.com/user-attachments/assets/33894c32-a5c9-4a9c-989a-06ededa4033d">
 
 In the AWS Management Console, use the search bar at the top to type EC2.
 
@@ -49,6 +45,7 @@ Click the Launch Instance button to begin the process of creating a new EC2 inst
 **Step 4:** Choose an Amazon Machine Image (AMI)
 
 In the Choose an Amazon Machine Image (AMI) section, select an Ubuntu AMI (ensure it is Free Tier eligible, such as Ubuntu 22.04 LTS).
+<img width="1440" alt="Screenshot 2024-10-08 at 3 09 25 AM" src="https://github.com/user-attachments/assets/33894c32-a5c9-4a9c-989a-06ededa4033d">
 
 **Step 5:** Choose an Instance Type
 
@@ -83,7 +80,11 @@ Type: SSH | Protocol: TCP | Port Range: 22 | Source: My IP (for security)
 Review your configurations.Click Launch.
 
 If prompted, create or select a key pair for SSH access. Download the key pair file (.pem) and store it securely.
+<img width="1440" alt="Screenshot 2024-10-08 at 3 09 48 AM" src="https://github.com/user-attachments/assets/4130d061-c11f-4ed9-bcb9-8288ca6d51c3">
 
 Step 11: Access Your Instance
 
+<img width="1428" alt="Screenshot 2024-10-08 at 3 10 45 AM" src="https://github.com/user-attachments/assets/216f92ee-89d2-4ee4-8836-024a38b6ba10">
+
 After launching, navigate back to the Instances tab to see your newly created instance.Make a note of the Public IPv4 address.
+<img width="1196" alt="Screenshot 2024-10-08 at 3 11 07 AM" src="https://github.com/user-attachments/assets/48ad0d7b-71f0-4dab-b1ae-7481b7263d33">
