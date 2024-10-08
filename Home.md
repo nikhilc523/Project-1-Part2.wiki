@@ -262,4 +262,52 @@ Navigate to Docker Hub and log in to your account.
 * Push the image to Docker Hub: `docker push your-username/image_name:latest`
 
 
+# Deploying Docker on EC2
+
+## Installing Docker on EC2
+
+To install Docker on your Amazon EC2 instance, follow these steps:
+
+**Update the Package Repository:** Begin by updating the package repository to ensure you have the latest information about available packages.`sudo apt-get update`
+
+**Install Required Packages: **Install packages that allow apt to use packages over HTTPS. Command: `sudo apt-get install apt-transport-https ca-certificates curl software-properties-common`
+
+**Add Docker’s Official GPG Key:** This ensures that the software is coming from a trusted source. Command :`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+**Set up the Stable Repository: **Add the Docker repository to your system. Command :`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+
+**Update the Package Repository Again:** After adding the Docker repository, update the package index again. Command: sudo apt-get update
+
+**Install Docker:** Finally, install Docker on your EC2 instance. Command: sudo apt-get install docker-ce
+
+**Verify Docker Installation: **To check if Docker is installed correctly, run the following command: sudo docker --version
+
+Expected Output: You should see the installed version of Docker, e.g., Docker version 20.10.7, build f0df350.
+
+Configure Docker Permissions: To manage Docker as a non-root user, add your user to the docker group. `sudo usermod -aG docker $USER`
+**Note:** Log out and log back in for this to take effect.
+
+## Pulling Docker Image from Docker Hub
+
+To pull your Docker image from Docker Hub to the EC2 instance, follow these steps:
+
+Log into Your Docker Hub Account (Optional): If your image is private, you need to log in to Docker Hub. Command :`docker login`
+
+Enter your Docker Hub username and password when prompted.
+
+**Pull the Docker Image:** Use the docker pull command to download your Docker image from Docker Hub. Replace your_username/your_image_name with the appropriate image name. Command: docker pull your_username/your_image_name
+
+**Expected Output:** You should see progress messages indicating the layers being downloaded and a confirmation once the image is pulled successfully.
+
+
+## Running the Docker Container on EC2
+
+To run your Docker container on the EC2 instance, follow these steps:
+
+Run the Docker Container: Use the docker run command to start your container. Adjust the port mapping as needed (e.g., map port 8080 of the container to port 8080 of the host). Command : docker run -d -p 8080:8080 your_username/your_image_name
+
+**Expected Output:** You should see a container ID confirming that your container is running in detached mode.
+
+Access the Application: Open a web browser and navigate to http://your-ec2-instance-ip:8080 to access your application.
+
 
