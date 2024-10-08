@@ -101,7 +101,7 @@ Replace `/Users/apple/Downloads/websystems.pem` with the actual path to your .pe
 This command restricts the permissions on the file so that only you can read it, which is required by SSH for security reasons.
 
 **Step 2:** SSH into Your EC2 Instance
-Once the permissions are set, connect to the instance using SSH with the following command: `ssh -i /Users/apple/Downloads/websystems.pem ubuntu@54.161.120.72`
+Once the permissions are set, connect to the instance using SSH with the following command: `ssh -i /path/to/calstate-keypair.pem <your-ec2-public-ip>`
 
 Replace `/path/to/calstate-keypair.pem` with the path to your .pem file. Replace `<your-ec2-public-ip>` with the public IPv4 address of your EC2 instance (you can find this in the AWS EC2 dashboard under Instances).
 
