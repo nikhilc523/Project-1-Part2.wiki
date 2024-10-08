@@ -105,11 +105,11 @@ Once the permissions are set, connect to the instance using SSH with the followi
 
 Replace `/path/to/calstate-keypair.pem` with the path to your .pem file. Replace `<your-ec2-public-ip>` with the public IPv4 address of your EC2 instance (you can find this in the AWS EC2 dashboard under Instances).
 
-**Step 3:**Accept the Host Key
+**Step 3**: Accept the Host Key
 When prompted, type yes to accept the host key and continue connecting.
 
 <img width="791" alt="Screenshot 2024-10-08 at 3 44 44 AM" src="https://github.com/user-attachments/assets/312f4cc9-6355-43eb-bb3e-9d8797edf800">
-**Step 4:**Verify Connection
+**Step 4**: Verify Connection
 After successfully logging in, you’ll be connected to your EC2 instance.
 Run basic commands like sudo apt update to verify that everything is set up correctly.
 <img width="546" alt="Screenshot 2024-10-08 at 3 44 52 AM" src="https://github.com/user-attachments/assets/434cebe4-84e8-434f-a80f-fa7fb0aff7b2">
