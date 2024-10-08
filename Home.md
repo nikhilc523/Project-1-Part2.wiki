@@ -328,3 +328,42 @@ Access the Application: Open a web browser and navigate to http://your-ec2-insta
 
 <img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/2c90e262-bf66-4ffd-8bf6-149a7843b40f">
 
+
+# Testing the Deployment
+
+## Accessing the Deployed Application
+
+After successfully deploying your Docker container on the Amazon EC2 instance, you can access the application via a web browser using the following steps:
+
+**Open a Web Browser:** Launch your preferred web browser (e.g., Chrome, Firefox, Safari).
+
+**Enter the URL**: Type the following URL format in the address bar: `http://<ec2-public-ip>:<port>`
+`Replace <ec2-public-ip`> with your EC2 instance's public IP address (e.g., 54.161.120.72) and <port> with the port number you mapped to your Docker container (e.g., 8080 or 8081).
+
+For example, if you are using port 8080, the URL would look like this: http://54.161.120.72:8080 Or if you are using port 8081: http://54.161.120.72:8081
+
+**Press Enter: **Hit the Enter key to navigate to the URL.
+
+**View the Application:** You should see your deployed food app running in the browser.
+
+**Expected Outcome**
+
+Once you access the URL, the web application should load successfully, displaying the homepage or the relevant content of your app. If everything is set up correctly, you will be able to interact with the features of the application.
+
+## Screenshots
+Below are examples of what the application looks like in the browser. (You can insert screenshots of your application running here)
+
+<img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/fae39ea5-6acf-4607-8357-12b878369456">
+<img width="1439" alt="Screenshot 2024-10-08 at 5 08 15 AM" src="https://github.com/user-attachments/assets/9e871a6b-2e19-49cc-874d-968dcf53f66c">
+<img width="1440" alt="Screenshot 2024-10-08 at 5 07 47 AM" src="https://github.com/user-attachments/assets/9daee315-7032-4edc-bf58-935f9238969c">
+<img width="1440" alt="Screenshot 2024-10-08 at 5 07 37 AM" src="https://github.com/user-attachments/assets/354169ce-108b-447e-ae7a-3f15194fe1c8">
+<img width="1439" alt="Screenshot 2024-10-08 at 5 07 24 AM" src="https://github.com/user-attachments/assets/bbf517e4-7850-43b6-9cf0-f37382736426">
+<img width="1438" alt="Screenshot 2024-10-08 at 5 07 13 AM" src="https://github.com/user-attachments/assets/68750b92-4d8b-485d-9bb4-74fb2f6ca449">
+<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/321f5663-08af-441f-80c8-57c474d572fd">
+<img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/b86798f8-bf57-451b-ab4a-5146e01232ef">
+<img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/de39aca9-b429-4fa2-9003-f15759f30ff5">
+
+Example of the homepage of the Cal State East Bay Food App.
+
+
+Example of the About Us page of the Cal State East Bay Food App.
