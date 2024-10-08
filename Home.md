@@ -199,8 +199,7 @@ After the build process is complete, check the list of available Docker images :
 **Expected Output:**
 You should see your newly created image in the list:
 
-REPOSITORY           TAG                 IMAGE ID            CREATED             SIZE
-your-image-name      latest              abc123456789        2 minutes ago       133MB
+<img width="693" alt="Screenshot 2024-10-08 at 4 07 50 AM" src="https://github.com/user-attachments/assets/47000350-f8f5-4a2b-933b-044c6dfe4e60">
 
 ### Run the Docker Container
 
