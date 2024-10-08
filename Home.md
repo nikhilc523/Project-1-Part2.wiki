@@ -144,7 +144,7 @@ Below is the Dockerfile code, with explanations for each part:
 
 `COPY ./contact.html /usr/share/nginx/html/contact.html`
 
-`COPY ./sample.html /usr/share/nginx/html/sample.html` # Copy CSS files to the Nginx HTML directory`
+`COPY ./sample.html /usr/share/nginx/html/sample.html` `# Copy CSS files to the Nginx HTML directory`
 
 `COPY ./style.css /usr/share/nginx/html/style.css`
 
