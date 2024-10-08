@@ -158,15 +158,25 @@ Explanation of Each Line:
 `FROM nginx:1.23:` This specifies the base image as Nginx version 1.23, a stable version for web server usage.
 `COPY ./home.html /usr/share/nginx/html/home.html: `Copies the home.html file from your local directory to the Nginx HTML directory within the container.
 `COPY ./about.html /usr/share/nginx/html/about.html:` Copies the about.html file to the container.
+
 `COPY ./contact.html /usr/share/nginx/html/contact.html:` Copies the contact.html file.
+
 `COPY ./sample.html /usr/share/nginx/html/sample.html:` Copies the sample.html file.
+
 `COPY ./style.css /usr/share/nginx/html/style.css:` Copies the main CSS file.
+
 `COPY ./responsive-style.css /usr/share/nginx/html/responsive-style.css:` Copies the responsive CSS.
+
 `COPY ./contact.css /usr/share/nginx/html/contact.css: `Copies the contact CSS.
+
 `COPY ./js/main.js /usr/share/nginx/html/js/main.js:` Copies the JavaScript file to the container’s Nginx HTML directory.
+
 `COPY ./imgs /usr/share/nginx/html/imgs:` Copies the images folder into the container.
+
 `COPY ./Screenshot /usr/share/nginx/html/Screenshot:` Copies the Screenshot folder.
+
 `COPY ./default.conf /etc/nginx/conf.d/:` Copies a custom Nginx configuration file to configure the web server.
+
 `EXPOSE 80:` Exposes port 80 so the web server is accessible to users via HTTP.
 
 ## Building the Docker Image
