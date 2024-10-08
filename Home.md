@@ -387,6 +387,52 @@ Below are examples of what the application looks like in the browser. (You can i
 
 <img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/a20abb9f-416f-4cb5-a667-4722ba4f7c42">
 
+# Special Issue 1: Data Loss when an EC2 Instance Stops Running
+
+When you stop an EC2 instance, your data that is stored on the instance store (ephemeral storage) is lost because this storage is temporary. However, there are methods to preserve your instance and its data to avoid data loss.
+
+## Solution: Create an AMI and Store it in S3
+
+### Create an Amazon Machine Image (AMI):
+
+You can freeze your instance by creating an AMI. The AMI is a snapshot of your instance that captures all data and settings. When you restart, you can launch a new instance based on this AMI.
+
+### Steps to create an AMI:
+
+* Go to the EC2 dashboard in AWS.
+* Right-click on the instance you want to save.
+* Select Image > Create Image.
+* Configure the image details, such as name and description.
+* Once created, this image is stored in the AWS Elastic Block Store (EBS).
+
+## Exporting the AMI to Amazon S3:
+
+You can store the AMI in Amazon S3 for long-term backup or for exporting it outside AWS.
+
+Documentation link: Exporting EC2 Instances.
+
+Steps:
+
+* Use the EC2 CLI to export the AMI or go to the EC2 console and export it.
+* Define the S3 bucket for storage.
+* Reinstating or Duplicating the Instance:
+
+After creating and exporting an AMI, you can later launch a new EC2 instance from the saved AMI. This creates a new instance with the same configuration and data as the original one.
+
+### You can do this by:
+* Going to the AMIs section under EC2.
+* Selecting the stored AMI.
+* Clicking Launch to spin up a new instance.
+
+## Costs Involved:
+
+### Amazon S3 storage: You will be charged for the amount of space the AMI takes up in S3, as well as any data transfers.
+
+### EBS snapshot costs: If you create snapshots of EBS volumes, you will incur charges for the storage of the snapshot.
+
+
+
+
 
 #  YouTube Video Documentation
 Link to the YouTube video demonstrating the deployment process : https://youtu.be/gJpJ8b_uVkc
