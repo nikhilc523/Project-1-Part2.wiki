@@ -200,7 +200,9 @@ Expected Output:
 
 
 After the build process is complete, check the list of available Docker images : `docker images`
+
 **Expected Output:**
+
 You should see your newly created image in the list:
 
 <img width="693" alt="Screenshot 2024-10-08 at 4 07 50 AM" src="https://github.com/user-attachments/assets/47000350-f8f5-4a2b-933b-044c6dfe4e60">
@@ -209,9 +211,9 @@ You should see your newly created image in the list:
 
 Use the following command to run the Docker container, exposing port 80: `docker run -d -p 8080:80 your-image-name`
 
--d: Runs the container in detached mode (in the background).
+**-d**: Runs the container in detached mode (in the background).
 
--p 8080:80: Maps port 8080 on your local machine to port 80 in the container.
+**-p** 8080:80: Maps port 8080 on your local machine to port 80 in the container.
 ### Verify the Website
 
 Once the container is running, open your browser and navigate to: http://localhost:8080
