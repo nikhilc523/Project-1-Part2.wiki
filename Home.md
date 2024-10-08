@@ -230,6 +230,7 @@ After building your Docker image locally, you need to push it to Docker Hub so i
 First, log in to Docker Hub from the terminal. You need to have a Docker Hub account for this. Type command `docker login`
 
 You will be prompted to enter your Docker Hub username and password. After logging in successfully, you will see a confirmation message.
+<img width="714" alt="Screenshot 2024-10-08 at 4 47 52 AM" src="https://github.com/user-attachments/assets/5bb550ac-de3f-4e09-a784-5c9628ae7e82">
 
 **Step 2:** Tag the Docker Image
 
