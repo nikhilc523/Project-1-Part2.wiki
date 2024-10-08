@@ -115,3 +115,87 @@ Run basic commands like sudo apt update to verify that everything is set up corr
 <img width="546" alt="Screenshot 2024-10-08 at 3 44 52 AM" src="https://github.com/user-attachments/assets/434cebe4-84e8-434f-a80f-fa7fb0aff7b2">
 
 Now it is connected to the amazon ec2.
+
+
+# Docker Setup
+Creating the Dockerfile
+The Dockerfile is the blueprint for creating the Docker image. It specifies the base image, copies necessary files (HTML, CSS, JS, images), and sets up the Nginx web server to host the static content for the Cal State East Bay Food App.
+
+Below is the Dockerfile code, with explanations for each part:
+
+Dockerfile
+
+`# Use a specific version of the official Nginx image`
+`FROM nginx:1.23`
+
+`# Copy the HTML files to the Nginx HTML directory`
+`COPY ./home.html /usr/share/nginx/html/home.html`
+`COPY ./about.html /usr/share/nginx/html/about.html`
+`COPY ./contact.html /usr/share/nginx/html/contact.html`
+`COPY ./sample.html /usr/share/nginx/html/sample.html`
+
+`# Copy CSS files to the Nginx HTML directory`
+`COPY ./style.css /usr/share/nginx/html/style.css`
+`COPY ./responsive-style.css /usr/share/nginx/html/responsive-style.css`
+`COPY ./contact.css /usr/share/nginx/html/contact.css`
+
+`# Copy JavaScript files to the Nginx HTML directory`
+`COPY ./js/main.js /usr/share/nginx/html/js/main.js`
+
+`# Copy images to the Nginx HTML directory`
+`COPY ./imgs /usr/share/nginx/html/imgs`
+
+`# Copy screenshots to the Nginx HTML directory`
+`COPY ./Screenshot /usr/share/nginx/html/Screenshot`
+
+`# Copy the custom Nginx configuration file`
+`COPY ./default.conf /etc/nginx/conf.d/`
+
+`# Expose port 80`
+`EXPOSE 80`
+
+Explanation of Each Line:
+`FROM nginx:1.23:` This specifies the base image as Nginx version 1.23, a stable version for web server usage.
+`COPY ./home.html /usr/share/nginx/html/home.html: `Copies the home.html file from your local directory to the Nginx HTML directory within the container.
+`COPY ./about.html /usr/share/nginx/html/about.html:` Copies the about.html file to the container.
+`COPY ./contact.html /usr/share/nginx/html/contact.html:` Copies the contact.html file.
+`COPY ./sample.html /usr/share/nginx/html/sample.html:` Copies the sample.html file.
+`COPY ./style.css /usr/share/nginx/html/style.css:` Copies the main CSS file.
+`COPY ./responsive-style.css /usr/share/nginx/html/responsive-style.css:` Copies the responsive CSS.
+`COPY ./contact.css /usr/share/nginx/html/contact.css: `Copies the contact CSS.
+`COPY ./js/main.js /usr/share/nginx/html/js/main.js:` Copies the JavaScript file to the container’s Nginx HTML directory.
+`COPY ./imgs /usr/share/nginx/html/imgs:` Copies the images folder into the container.
+`COPY ./Screenshot /usr/share/nginx/html/Screenshot:` Copies the Screenshot folder.
+`COPY ./default.conf /etc/nginx/conf.d/:` Copies a custom Nginx configuration file to configure the web server.
+`EXPOSE 80:` Exposes port 80 so the web server is accessible to users via HTTP.
+
+## Building the Docker Image
+Follow these steps to build your Docker image from the Dockerfile:
+
+### Navigate to Your Project Directory
+
+Open your terminal and navigate to the directory where your Dockerfile and project files are located.` cd path/to/your/project-directory`
+
+### Build the Docker Image
+
+Use the docker build command to create an image from your Dockerfile. Replace your-image-name with your desired image name: `docker build -t your-image-name .`
+
+Expected Output:
+
+After the build process is complete, check the list of available Docker images : `docker images`
+**Expected Output:**
+You should see your newly created image in the list:
+
+REPOSITORY           TAG                 IMAGE ID            CREATED             SIZE
+your-image-name      latest              abc123456789        2 minutes ago       133MB
+
+### Run the Docker Container
+
+Use the following command to run the Docker container, exposing port 80: `docker run -d -p 8080:80 your-image-name`
+-d: Runs the container in detached mode (in the background).
+-p 8080:80: Maps port 8080 on your local machine to port 80 in the container.
+Verify the Website
+Once the container is running, open your browser and navigate to: http://localhost:8080
+You should see your static web content running inside the Docker container.
+
+
