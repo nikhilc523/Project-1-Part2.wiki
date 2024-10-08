@@ -33,6 +33,10 @@ Go to the [AWS Management Console](https://aws.amazon.com/console/).
 Log in with your AWS account credentials. If you don't have an account, you'll need to create one.
 
 **Step 2:** Access the EC2 Dashboard
+<img width="1196" alt="Screenshot 2024-10-08 at 3 11 07 AM" src="https://github.com/user-attachments/assets/48ad0d7b-71f0-4dab-b1ae-7481b7263d33">
+<img width="1428" alt="Screenshot 2024-10-08 at 3 10 45 AM" src="https://github.com/user-attachments/assets/216f92ee-89d2-4ee4-8836-024a38b6ba10">
+<img width="1440" alt="Screenshot 2024-10-08 at 3 09 48 AM" src="https://github.com/user-attachments/assets/4130d061-c11f-4ed9-bcb9-8288ca6d51c3">
+<img width="1440" alt="Screenshot 2024-10-08 at 3 09 25 AM" src="https://github.com/user-attachments/assets/33894c32-a5c9-4a9c-989a-06ededa4033d">
 
 In the AWS Management Console, use the search bar at the top to type EC2.
 
