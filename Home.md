@@ -52,15 +52,11 @@ For the Instance Type, select t2.micro, which is Free Tier eligible.
 
 **Step 6:** Configure Instance Details
 
-Click Next: Configure Instance Details.
-
-Configure any specific details as needed (default settings are usually sufficient for basic setups).
+Click Next: Configure Instance Details.Configure any specific details as needed (default settings are usually sufficient for basic setups).
 
 **Step 7:** Add Storage
 
-In the Add Storage section, you can leave the default settings, which typically include an 8GB root volume.
-
-Click Next: Add Tags.
+In the Add Storage section, you can leave the default settings, which typically include an 8GB root volume.Click Next: Add Tags.
 
 **Step 8:** Add Tags (Optional)
 
@@ -80,14 +76,10 @@ Type: SSH | Protocol: TCP | Port Range: 22 | Source: My IP (for security)
 
 **Step 10:** Review and Launch
 
-Review your configurations.
-
-Click Launch.
+Review your configurations.Click Launch.
 
 If prompted, create or select a key pair for SSH access. Download the key pair file (.pem) and store it securely.
 
 Step 11: Access Your Instance
 
-After launching, navigate back to the Instances tab to see your newly created instance.
-
-Make a note of the Public IPv4 address.
+After launching, navigate back to the Instances tab to see your newly created instance.Make a note of the Public IPv4 address.
