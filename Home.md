@@ -95,9 +95,8 @@ After launching, navigate back to the Instances tab to see your newly created in
 **Step 1:** Change Key Pair File Permissions
 After downloading your key pair (.pem file), open your terminal (Linux or macOS) or SSH client (on Windows, use a tool like Git Bash).
 Navigate to the directory where your key pair file is stored.
-Run the following command to ensure the file has the correct permissions:
+Run the following command to ensure the file has the correct permissions:`chmod 400 /path/to/calstate-keypair.pem`
 
-`chmod 400 /path/to/calstate-keypair.pem`
 Replace `/path/to/calstate-keypair.pem` with the actual path to your .pem file.
 This command restricts the permissions on the file so that only you can read it, which is required by SSH for security reasons.
 
