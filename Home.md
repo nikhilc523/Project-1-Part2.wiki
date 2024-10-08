@@ -95,13 +95,13 @@ After launching, navigate back to the Instances tab to see your newly created in
 **Step 1:** Change Key Pair File Permissions
 After downloading your key pair (.pem file), open your terminal (Linux or macOS) or SSH client (on Windows, use a tool like Git Bash).
 Navigate to the directory where your key pair file is stored.
-Run the following command to ensure the file has the correct permissions:`chmod 400 /path/to/calstate-keypair.pem`
+Run the following command to ensure the file has the correct permissions:`chmod 400 /Users/apple/Downloads/websystems.pem`
 
-Replace `/path/to/calstate-keypair.pem` with the actual path to your .pem file.
+Replace `/Users/apple/Downloads/websystems.pem` with the actual path to your .pem file.
 This command restricts the permissions on the file so that only you can read it, which is required by SSH for security reasons.
 
 **Step 2:** SSH into Your EC2 Instance
-Once the permissions are set, connect to the instance using SSH with the following command: `ssh -i /path/to/calstate-keypair.pem ubuntu@<your-ec2-public-ip>`
+Once the permissions are set, connect to the instance using SSH with the following command: `ssh -i /Users/apple/Downloads/websystems.pem ubuntu@54.161.120.72`
 
 Replace `/path/to/calstate-keypair.pem` with the path to your .pem file. Replace `<your-ec2-public-ip>` with the public IPv4 address of your EC2 instance (you can find this in the AWS EC2 dashboard under Instances).
 
@@ -113,3 +113,5 @@ When prompted, type yes to accept the host key and continue connecting.
 After successfully logging in, you’ll be connected to your EC2 instance.
 Run basic commands like sudo apt update to verify that everything is set up correctly.
 <img width="546" alt="Screenshot 2024-10-08 at 3 44 52 AM" src="https://github.com/user-attachments/assets/434cebe4-84e8-434f-a80f-fa7fb0aff7b2">
+
+Now it is connected to the amazon ec2.
