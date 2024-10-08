@@ -352,16 +352,17 @@ Once you access the URL, the web application should load successfully, displayin
 
 ## Screenshots
 Below are examples of what the application looks like in the browser. (You can insert screenshots of your application running here)
+<img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/b9ba4a5d-deb7-4f91-acc4-9197ab0928df">
+<img width="1439" alt="Screenshot 2024-10-08 at 5 08 15 AM" src="https://github.com/user-attachments/assets/94b1a0f6-6b97-4f34-8c14-838cd2918b12">
+<img width="1440" alt="Screenshot 2024-10-08 at 5 07 47 AM" src="https://github.com/user-attachments/assets/c5aadca4-ca8b-4f5b-a7f3-ba84949344ef">
+<img width="1440" alt="Screenshot 2024-10-08 at 5 07 37 AM" src="https://github.com/user-attachments/assets/afc022d4-550d-414b-b2ca-6e2f3c480e9d">
+<img width="1439" alt="Screenshot 2024-10-08 at 5 07 24 AM" src="https://github.com/user-attachments/assets/9ac5ff3a-b542-494e-8f81-94212e043e9c">
+<img width="1438" alt="Screenshot 2024-10-08 at 5 07 13 AM" src="https://github.com/user-attachments/assets/12d72734-99f7-4a93-8bf8-5a3bb52eb264">
+<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/4b931115-73dd-4212-aeb4-b780339ccd64">
+<img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/85982327-a45c-48a5-b9e9-f02858b82bc4">
+<img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/d72afbb3-2754-4b32-9476-7f0d73dff18f">
 
-<img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/fae39ea5-6acf-4607-8357-12b878369456">
-<img width="1439" alt="Screenshot 2024-10-08 at 5 08 15 AM" src="https://github.com/user-attachments/assets/9e871a6b-2e19-49cc-874d-968dcf53f66c">
-<img width="1440" alt="Screenshot 2024-10-08 at 5 07 47 AM" src="https://github.com/user-attachments/assets/9daee315-7032-4edc-bf58-935f9238969c">
-<img width="1440" alt="Screenshot 2024-10-08 at 5 07 37 AM" src="https://github.com/user-attachments/assets/354169ce-108b-447e-ae7a-3f15194fe1c8">
-<img width="1439" alt="Screenshot 2024-10-08 at 5 07 24 AM" src="https://github.com/user-attachments/assets/bbf517e4-7850-43b6-9cf0-f37382736426">
-<img width="1438" alt="Screenshot 2024-10-08 at 5 07 13 AM" src="https://github.com/user-attachments/assets/68750b92-4d8b-485d-9bb4-74fb2f6ca449">
-<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/321f5663-08af-441f-80c8-57c474d572fd">
-<img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/b86798f8-bf57-451b-ab4a-5146e01232ef">
-<img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/de39aca9-b429-4fa2-9003-f15759f30ff5">
+
 
 Example of the homepage of the Cal State East Bay Food App.
 
