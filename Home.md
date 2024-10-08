@@ -436,9 +436,9 @@ After creating and exporting an AMI, you can later launch a new EC2 instance fro
 
 ## Costs Involved:
 
-** Amazon S3 storage: **You will be charged for the amount of space the AMI takes up in S3, as well as any data transfers.
+**Amazon S3 storage**: You will be charged for the amount of space the AMI takes up in S3, as well as any data transfers.
 
-** EBS snapshot costs:** If you create snapshots of EBS volumes, you will incur charges for the storage of the snapshot.
+**EBS snapshot costs**: If you create snapshots of EBS volumes, you will incur charges for the storage of the snapshot.
 
 
 
