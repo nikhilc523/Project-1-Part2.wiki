@@ -126,7 +126,7 @@ Now it is connected to the amazon ec2.
 # Docker Setup
 
 Creating the Dockerfile
-The Dockerfile is the blueprint for creating the Docker image. It specifies the base image, copies necessary files (HTML, CSS, JS, images), and sets up the Nginx web server to host the static content for the Cal State East Bay Food App.
+The Dockerfile is the blueprint for creating the Docker image. It specifies the base image, copies necessary files (HTML, CSS, JS, images), and sets up the Nginx web server to host the static content for the BigBites.
 
 Below is the Dockerfile code, with explanations for each part:
 
