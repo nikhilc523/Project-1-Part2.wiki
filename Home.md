@@ -211,6 +211,8 @@ You should see your newly created image in the list:
 
 Use the following command to run the Docker container, exposing port 80: `docker run -d -p 8080:80 your-image-name`
 
+<img width="524" alt="Screenshot 2024-10-08 at 5 28 01 AM" src="https://github.com/user-attachments/assets/32afa7b8-dea1-4c77-9586-019e45982a2f">
+
 **-d**: Runs the container in detached mode (in the background).
 
 **-p** 8080:80: Maps port 8080 on your local machine to port 80 in the container.
