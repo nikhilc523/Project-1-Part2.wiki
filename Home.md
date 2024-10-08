@@ -397,7 +397,7 @@ When you stop an EC2 instance, your data that is stored on the instance store (e
 
 You can freeze your instance by creating an AMI. The AMI is a snapshot of your instance that captures all data and settings. When you restart, you can launch a new instance based on this AMI.
 
-### Steps to create an AMI:
+** Steps to create an AMI:**
 
 * Go to the EC2 dashboard in AWS.
 * Right-click on the instance you want to save.
@@ -405,13 +405,13 @@ You can freeze your instance by creating an AMI. The AMI is a snapshot of your i
 * Configure the image details, such as name and description.
 * Once created, this image is stored in the AWS Elastic Block Store (EBS).
 
-## Exporting the AMI to Amazon S3:
+###  Exporting the AMI to Amazon S3:
 
 You can store the AMI in Amazon S3 for long-term backup or for exporting it outside AWS.
 
 Documentation link: Exporting EC2 Instances.
 
-Steps:
+**Steps:**
 
 * Use the EC2 CLI to export the AMI or go to the EC2 console and export it.
 * Define the S3 bucket for storage.
@@ -426,9 +426,9 @@ After creating and exporting an AMI, you can later launch a new EC2 instance fro
 
 ## Costs Involved:
 
-### Amazon S3 storage: You will be charged for the amount of space the AMI takes up in S3, as well as any data transfers.
+** Amazon S3 storage: **You will be charged for the amount of space the AMI takes up in S3, as well as any data transfers.
 
-### EBS snapshot costs: If you create snapshots of EBS volumes, you will incur charges for the storage of the snapshot.
+** EBS snapshot costs:** If you create snapshots of EBS volumes, you will incur charges for the storage of the snapshot.
 
 
 
