@@ -271,18 +271,25 @@ To install Docker on your Amazon EC2 instance, follow these steps:
 **Update the Package Repository:** Begin by updating the package repository to ensure you have the latest information about available packages.`sudo apt-get update`
 
 **Install Required Packages: **Install packages that allow apt to use packages over HTTPS. Command: `sudo apt-get install apt-transport-https ca-certificates curl software-properties-common`
+<img width="867" alt="Screenshot 2024-10-08 at 4 43 34 AM" src="https://github.com/user-attachments/assets/ab37bcd0-b60d-49bc-a65d-79d8ab3a467e">
+
+
 
 **Add Docker’s Official GPG Key:** This ensures that the software is coming from a trusted source. Command :`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
 **Set up the Stable Repository: **Add the Docker repository to your system. Command :`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
 
 **Update the Package Repository Again:** After adding the Docker repository, update the package index again. Command: `sudo apt-get update`
+<img width="1214" alt="Screenshot 2024-10-08 at 4 42 48 AM" src="https://github.com/user-attachments/assets/98b58f88-3e74-4d6c-b34f-cdfa8a23d491">
 
 **Install Docker:** Finally, install Docker on your EC2 instance. Command: `sudo apt-get install docker-ce`
 
 **Verify Docker Installation: **To check if Docker is installed correctly, run the following command: `sudo docker --version`
+<img width="416" alt="Screenshot 2024-10-08 at 4 45 08 AM" src="https://github.com/user-attachments/assets/4c45a3db-3a1d-4e8f-ba57-7d70bddff7a6">
 
 Expected Output: You should see the installed version of Docker, e.g., Docker version 20.10.7, build f0df350.
+
+
 
 Configure Docker Permissions: To manage Docker as a non-root user, add your user to the docker group. `sudo usermod -aG docker $USER`
 **Note:** Log out and log back in for this to take effect.
