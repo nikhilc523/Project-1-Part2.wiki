@@ -407,7 +407,7 @@ When you stop an EC2 instance, your data that is stored on the instance store (e
 
 You can freeze your instance by creating an AMI. The AMI is a snapshot of your instance that captures all data and settings. When you restart, you can launch a new instance based on this AMI.
 
-** Steps to create an AMI:**
+** Steps to create an AMI**:
 
 * Go to the EC2 dashboard in AWS.
 * Right-click on the instance you want to save.
