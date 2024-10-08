@@ -192,7 +192,8 @@ Use the docker build command to create an image from your Dockerfile. Replace yo
 
 Expected Output:
 
-<img width="1436" alt="Screenshot 2024-10-08 at 3 59 39 AM" src="https://github.com/user-attachments/assets/d6083097-c5c4-4d89-9678-92f11d23e72e">
+<img width="777" alt="Screenshot 2024-10-08 at 3 58 48 AM" src="https://github.com/user-attachments/assets/5cc57b46-edcf-4116-b751-a30ec48c6446">
+
 
 After the build process is complete, check the list of available Docker images : `docker images`
 **Expected Output:**
@@ -210,6 +211,8 @@ Verify the Website
 Once the container is running, open your browser and navigate to: http://localhost:8080
 You should see your static web content running inside the Docker container.
 
-<img width="777" alt="Screenshot 2024-10-08 at 3 58 48 AM" src="https://github.com/user-attachments/assets/5cc57b46-edcf-4116-b751-a30ec48c6446">
+<img width="1436" alt="Screenshot 2024-10-08 at 3 59 39 AM" src="https://github.com/user-attachments/assets/d6083097-c5c4-4d89-9678-92f11d23e72e">
+
+
 
 
