@@ -101,11 +101,13 @@ Replace `/Users/apple/Downloads/websystems.pem` with the actual path to your .pe
 This command restricts the permissions on the file so that only you can read it, which is required by SSH for security reasons.
 
 **Step 2:** SSH into Your EC2 Instance
+
 Once the permissions are set, connect to the instance using SSH with the following command: `ssh -i /path/to/calstate-keypair.pem <your-ec2-public-ip>`
 
 Replace `/path/to/calstate-keypair.pem` with the path to your .pem file. Replace `<your-ec2-public-ip>` with the public IPv4 address of your EC2 instance (you can find this in the AWS EC2 dashboard under Instances).
 
 **Step 3**: Accept the Host Key
+
 When prompted, type yes to accept the host key and continue connecting.
 
 <img width="791" alt="Screenshot 2024-10-08 at 3 44 44 AM" src="https://github.com/user-attachments/assets/312f4cc9-6355-43eb-bb3e-9d8797edf800">
@@ -118,6 +120,7 @@ Now it is connected to the amazon ec2.
 
 
 # Docker Setup
+
 Creating the Dockerfile
 The Dockerfile is the blueprint for creating the Docker image. It specifies the base image, copies necessary files (HTML, CSS, JS, images), and sets up the Nginx web server to host the static content for the Cal State East Bay Food App.
 
