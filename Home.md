@@ -155,7 +155,8 @@ Below is the Dockerfile code, with explanations for each part:
 
 `# Expose port 80` `EXPOSE 80`
 
-Explanation of Each Line:
+## Explanation of Each Line:
+
 `FROM nginx:1.23:` This specifies the base image as Nginx version 1.23, a stable version for web server usage.
 
 `COPY ./home.html /usr/share/nginx/html/home.html: `Copies the home.html file from your local directory to the Nginx HTML directory within the container.
