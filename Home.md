@@ -389,7 +389,27 @@ Below are examples of what the application looks like in the browser. (You can i
 
 
 #  YouTube Video Documentation
-Link to the YouTube video demonstrating the deployment process.
+Link to the YouTube video demonstrating the deployment process : https://youtu.be/gJpJ8b_uVkc
+## Video Overview
+The video covers the following key topics:
 
-Briefly describe what the video covers.
+### Creating and Deploying a Docker Image:
+
+Steps to create a Docker image, run it locally, and push it to Docker Hub.Instructions on how to run the Docker image on an Amazon EC2 instance.
+
+### Website Demonstration:
+
+A walkthrough of the web application, showcasing its functionality and design.
+
+### CSS Usage:
+
+Discussion on the CSS styles applied to the web pages, including layout and responsiveness.
+
+### JavaScript Interactions:
+
+Explanation of JavaScript functionalities, including:
+
+* Utilizing Bootstrap for responsive design, ensuring the website adapts seamlessly to mobile views.
+
+* Implementing form validation with user feedback through toast notifications.
 
