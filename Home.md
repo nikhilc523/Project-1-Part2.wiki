@@ -14,12 +14,12 @@ The Big Bite Project is a web-based platform that showcases diverse meal options
 **Documentation: ** Document the entire setup and deployment process in the GitHub repository's Wiki. This includes detailed steps for setting up the Docker container and deploying it on EC2, along with a YouTube video showcasing the working site.
 
 ## Technologies Used
-**Amazon EC2:** Cloud server to host and deploy the web app.
+**Amazon EC2: **Cloud server to host and deploy the web app.
 
-**Docker: ** Containerization of the app to ensure seamless deployment.
+**Docker:** Containerization of the app to ensure seamless deployment.
 
-**HTML, CSS, JavaScript: ** Front-end technologies used to build the website.
+**HTML, CSS, JavaScript:**  Front-end technologies used to build the website.
 
 **Bootstrap:** Framework to create a mobile-friendly, responsive design.
 
-**GitHub: **Source code management, documentation, and project version control.
+**GitHub:** Source code management, documentation, and project version control.
