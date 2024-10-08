@@ -7,11 +7,11 @@ The Big Bite Project is a web-based platform that showcases diverse meal options
 ## Goals and Objectives
  **Develop a Static Website**: Create a multi-page website with sections like Home, About Us, and Contact, designed to highlight the food offerings at Cal State East Bay.
 
-**Amazon EC2 Deployment**: Deploy the website on a cloud-based Amazon EC2 instance using an Ubuntu Free Tier-eligible AMI to ensure high availability.
+**Amazon EC2 Deployment: **Deploy the website on a cloud-based Amazon EC2 instance using an Ubuntu Free Tier-eligible AMI to ensure high availability.
 
 **Docker Containerization**: Use Docker to containerize the website, making deployment consistent across different environments.
 
-**Documentation: ** Document the entire setup and deployment process in the GitHub repository's Wiki. This includes detailed steps for setting up the Docker container and deploying it on EC2, along with a YouTube video showcasing the working site.
+**Documentation: **Document the entire setup and deployment process in the GitHub repository's Wiki. This includes detailed steps for setting up the Docker container and deploying it on EC2, along with a YouTube video showcasing the working site.
 
 ## Technologies Used
 **Amazon EC2: **Cloud server to host and deploy the web app.
