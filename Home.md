@@ -323,8 +323,8 @@ Run the Docker Container: Use the docker run command to start your container. Ad
 **Expected Output:** You should see a container ID confirming that your container is running in detached mode.
 <img width="620" alt="Screenshot 2024-10-08 at 4 59 02 AM" src="https://github.com/user-attachments/assets/571933d5-ef4f-47fd-bf0d-45926364e665">
 
+
+Access the Application: Open a web browser and navigate to http://your-ec2-instance-ip:8080 to access your application. Here my public ip address is `54.161.120.72`. We can access the website at http://54.161.120.72:8080/
+
 <img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/2c90e262-bf66-4ffd-8bf6-149a7843b40f">
-
-Access the Application: Open a web browser and navigate to http://your-ec2-instance-ip:8080 to access your application.
-
 
