@@ -358,13 +358,19 @@ Below are examples of what the application looks like in the browser. (You can i
 <img width="1440" alt="Screenshot 2024-10-08 at 5 07 37 AM" src="https://github.com/user-attachments/assets/afc022d4-550d-414b-b2ca-6e2f3c480e9d">
 <img width="1439" alt="Screenshot 2024-10-08 at 5 07 24 AM" src="https://github.com/user-attachments/assets/9ac5ff3a-b542-494e-8f81-94212e043e9c">
 <img width="1438" alt="Screenshot 2024-10-08 at 5 07 13 AM" src="https://github.com/user-attachments/assets/12d72734-99f7-4a93-8bf8-5a3bb52eb264">
-<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/4b931115-73dd-4212-aeb4-b780339ccd64">
+
+
+Example of the homepage of the Bigbites website.
+
 <img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/85982327-a45c-48a5-b9e9-f02858b82bc4">
+
 <img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/d72afbb3-2754-4b32-9476-7f0d73dff18f">
 
 
+Example of the About Us page of the Bigoted Websites
 
-Example of the homepage of the Cal State East Bay Food App.
+<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/4b931115-73dd-4212-aeb4-b780339ccd64">
 
+<img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/85982327-a45c-48a5-b9e9-f02858b82bc4">
 
-Example of the About Us page of the Cal State East Bay Food App.
+<img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/d72afbb3-2754-4b32-9476-7f0d73dff18f">
