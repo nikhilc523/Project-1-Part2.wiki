@@ -352,7 +352,7 @@ After successfully deploying your Docker container on the Amazon EC2 instance, y
 
 For example, if you are using port 8080, the URL would look like this: http://54.161.120.72:8080 Or if you are using port 8081: http://54.161.120.72:8081
 
-**Press Enter: **Hit the Enter key to navigate to the URL.
+**Press Enter**: Hit the Enter key to navigate to the URL.
 
 **View the Application:** You should see your deployed food app running in the browser.
 
