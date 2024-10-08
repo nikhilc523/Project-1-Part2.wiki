@@ -215,6 +215,40 @@ You should see your static web content running inside the Docker container.
 
 <img width="1436" alt="Screenshot 2024-10-08 at 3 59 39 AM" src="https://github.com/user-attachments/assets/d6083097-c5c4-4d89-9678-92f11d23e72e">
 
+## Pushing the Docker Image to Docker Hub
+After building your Docker image locally, you need to push it to Docker Hub so it can be deployed to other machines, such as an Amazon EC2 instance. Below are the steps to push your image to Docker Hub.
+
+**Step 1:** Log in to Docker Hub
+First, log in to Docker Hub from the terminal. You need to have a Docker Hub account for this. Type command `docker login`
+
+You will be prompted to enter your Docker Hub username and password. After logging in successfully, you will see a confirmation message.
+
+**Step 2:** Tag the Docker Image
+
+Docker images need to be tagged with the repository name before they can be pushed to Docker Hub. The tag format is:`docker tag <image-id> <docker-username>/<repository-name>:<tag>`
+For example, if your image ID is abc123456789 and your Docker Hub username is your-username, you can tag it as follows:
+`docker tag abc123456789 your-username/bigbites:latest` This command associates the image with the repository your-username/bigbites and gives it the latest tag.
+
+**Step 3:** Push the Docker Image to Docker Hub
+
+Once the image is tagged, you can push it to Docker Hub using the docker push command. `docker push nikhilc18/bigbites:latest`
+Expected Output:
+You will see the progress of your image being uploaded to Docker Hub. It will look something like this:
+
+<img width="729" alt="Screenshot 2024-10-08 at 4 15 44 AM" src="https://github.com/user-attachments/assets/9382e809-b7ca-4f46-83f6-0dd2b926a071">
+
+**Step 4:** Verify on Docker Hub
+
+Navigate to Docker Hub and log in to your account.
+
+* Go to your Repositories section.
+* You should see your newly pushed image (big bites) listed under your repositories.
+* Clicking on the repository will show the image, its tags, and the command to pull it.
+
+### Summary of Commands
+* Log in to Docker Hub: `docker login`
+* `docker tag abc123456789 your-username/image_name:latest`
+* Push the image to Docker Hub: `docker push your-username/image_name:latest`
 
 
 
