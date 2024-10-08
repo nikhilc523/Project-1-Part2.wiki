@@ -92,6 +92,7 @@ After launching, navigate back to the Instances tab to see your newly created in
 
 
 ## Connecting to the EC2 Instance
+
 **Step 1:** Change Key Pair File Permissions
 After downloading your key pair (.pem file), open your terminal (Linux or macOS) or SSH client (on Windows, use a tool like Git Bash).
 Navigate to the directory where your key pair file is stored.
@@ -111,7 +112,9 @@ Replace `/path/to/calstate-keypair.pem` with the path to your .pem file. Replace
 When prompted, type yes to accept the host key and continue connecting.
 
 <img width="791" alt="Screenshot 2024-10-08 at 3 44 44 AM" src="https://github.com/user-attachments/assets/312f4cc9-6355-43eb-bb3e-9d8797edf800">
+
 **Step 4**: Verify Connection
+
 After successfully logging in, you’ll be connected to your EC2 instance.
 Run basic commands like sudo apt update to verify that everything is set up correctly.
 <img width="546" alt="Screenshot 2024-10-08 at 3 44 52 AM" src="https://github.com/user-attachments/assets/434cebe4-84e8-434f-a80f-fa7fb0aff7b2">
