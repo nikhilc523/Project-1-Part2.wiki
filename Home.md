@@ -219,11 +219,13 @@ Use the following command to run the Docker container, exposing port 80: `docker
 ### Verify the Website
 
 Once the container is running, open your browser and navigate to: http://localhost:8080
+
 You should see your static web content running inside the Docker container.
 
 <img width="1436" alt="Screenshot 2024-10-08 at 3 59 39 AM" src="https://github.com/user-attachments/assets/d6083097-c5c4-4d89-9678-92f11d23e72e">
 
 ## Pushing the Docker Image to Docker Hub
+
 After building your Docker image locally, you need to push it to Docker Hub so it can be deployed to other machines, such as an Amazon EC2 instance. Below are the steps to push your image to Docker Hub.
 
 **Step 1:** Log in to Docker Hub
