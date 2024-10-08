@@ -333,6 +333,7 @@ To run your Docker container on the EC2 instance, follow these steps:
 Run the Docker Container: Use the docker run command to start your container. Adjust the port mapping as needed (e.g., map port 8080 of the container to port 8080 of the host). Command : `docker run -d -p 8080:8080 your_username/your_image_name`
 
 **Expected Output:** You should see a container ID confirming that your container is running in detached mode.
+
 <img width="620" alt="Screenshot 2024-10-08 at 4 59 02 AM" src="https://github.com/user-attachments/assets/571933d5-ef4f-47fd-bf0d-45926364e665">
 
 
