@@ -295,7 +295,7 @@ Log into Your Docker Hub Account (Optional): If your image is private, you need 
 
 Enter your Docker Hub username and password when prompted.
 
-**Pull the Docker Image:** Use the docker pull command to download your Docker image from Docker Hub. Replace your_username/your_image_name with the appropriate image name. Command: docker pull your_username/your_image_name
+**Pull the Docker Image:** Use the docker pull command to download your Docker image from Docker Hub. Replace your_username/your_image_name with the appropriate image name. Command: `docker pull your_username/your_image_name`
 
 **Expected Output:** You should see progress messages indicating the layers being downloaded and a confirmation once the image is pulled successfully.
 
@@ -304,7 +304,7 @@ Enter your Docker Hub username and password when prompted.
 
 To run your Docker container on the EC2 instance, follow these steps:
 
-Run the Docker Container: Use the docker run command to start your container. Adjust the port mapping as needed (e.g., map port 8080 of the container to port 8080 of the host). Command : docker run -d -p 8080:8080 your_username/your_image_name
+Run the Docker Container: Use the docker run command to start your container. Adjust the port mapping as needed (e.g., map port 8080 of the container to port 8080 of the host). Command : `docker run -d -p 8080:8080 your_username/your_image_name`
 
 **Expected Output:** You should see a container ID confirming that your container is running in detached mode.
 
