@@ -276,11 +276,11 @@ To install Docker on your Amazon EC2 instance, follow these steps:
 
 **Set up the Stable Repository: **Add the Docker repository to your system. Command :`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
 
-**Update the Package Repository Again:** After adding the Docker repository, update the package index again. Command: sudo apt-get update
+**Update the Package Repository Again:** After adding the Docker repository, update the package index again. Command: `sudo apt-get update`
 
-**Install Docker:** Finally, install Docker on your EC2 instance. Command: sudo apt-get install docker-ce
+**Install Docker:** Finally, install Docker on your EC2 instance. Command: `sudo apt-get install docker-ce`
 
-**Verify Docker Installation: **To check if Docker is installed correctly, run the following command: sudo docker --version
+**Verify Docker Installation: **To check if Docker is installed correctly, run the following command: `sudo docker --version`
 
 Expected Output: You should see the installed version of Docker, e.g., Docker version 20.10.7, build f0df350.
 
