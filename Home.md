@@ -371,9 +371,15 @@ Below are examples of what the application looks like in the browser. (You can i
 <img width="1440" alt="Screenshot 2024-10-08 at 5 07 47 AM" src="https://github.com/user-attachments/assets/6610bc7e-5a17-4358-9b4b-4901c6d96edd">
 
 
-## Example of the Contact page of the Bigoted Websites
+## Example of the Contact page of the Bigbites Websites
 
 <img width="1439" alt="Screenshot 2024-10-08 at 5 08 15 AM" src="https://github.com/user-attachments/assets/502d2ef4-21c0-422a-81d1-3d07a9bacc74">
 
 <img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/a20abb9f-416f-4cb5-a667-4722ba4f7c42">
+
+
+#  YouTube Video Documentation
+Link to the YouTube video demonstrating the deployment process.
+
+Briefly describe what the video covers.
 
