@@ -355,19 +355,25 @@ Below are examples of what the application looks like in the browser. (You can i
 
 
 
-Example of the homepage of the Bigbites website.
+## Example of the homepage of the Bigbites website.
 
 <img width="1437" alt="Screenshot 2024-10-08 at 5 06 42 AM" src="https://github.com/user-attachments/assets/85982327-a45c-48a5-b9e9-f02858b82bc4">
 
-<img width="1436" alt="Screenshot 2024-10-08 at 4 59 40 AM" src="https://github.com/user-attachments/assets/d72afbb3-2754-4b32-9476-7f0d73dff18f">
+<img width="1347" alt="Screenshot 2024-10-08 at 5 06 58 AM" src="https://github.com/user-attachments/assets/083b88c1-3ca9-4bcf-90ab-b739b84be26f">
 
 
-Example of the About Us page of the Bigoted Websites
+
+## Example of the About Us page of the Bigbites Websites
+
 <img width="1438" alt="Screenshot 2024-10-08 at 5 07 13 AM" src="https://github.com/user-attachments/assets/d5f5c2ec-9cf7-4561-ad13-4cd4423c0385">
 <img width="1439" alt="Screenshot 2024-10-08 at 5 07 24 AM" src="https://github.com/user-attachments/assets/7f46f972-5ca6-4082-9003-3a09f6710e25">
 <img width="1440" alt="Screenshot 2024-10-08 at 5 07 37 AM" src="https://github.com/user-attachments/assets/3e02f36e-4e14-41ee-9483-f7bef01ab793">
 <img width="1440" alt="Screenshot 2024-10-08 at 5 07 47 AM" src="https://github.com/user-attachments/assets/6610bc7e-5a17-4358-9b4b-4901c6d96edd">
 
 
+## Example of the Contact page of the Bigoted Websites
 
+<img width="1439" alt="Screenshot 2024-10-08 at 5 08 15 AM" src="https://github.com/user-attachments/assets/502d2ef4-21c0-422a-81d1-3d07a9bacc74">
+
+<img width="1432" alt="Screenshot 2024-10-08 at 5 08 44 AM" src="https://github.com/user-attachments/assets/a20abb9f-416f-4cb5-a667-4722ba4f7c42">
 
